@@ -45,3 +45,5 @@ This will open up the List of Points for the Issues. You can edit a specific poi
 
 Here you enter the question and answer.
 These points can thereafter be added to an issue page and they will appear at the bottom of the page.
+
+![Issues key questions](https://powersmart.ng/static/docs/issue-point4.png)
