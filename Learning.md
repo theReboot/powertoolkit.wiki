@@ -6,4 +6,8 @@ The Learning page serves as a resource for journalists to bolster their investig
 
 ## Lessons
 
+[Bayo: Creating/removing/editing lessons]
+
 ## Exams
+
+[Bayo: How to set a reviewer's email address. All things email]
