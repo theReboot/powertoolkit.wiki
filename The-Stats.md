@@ -1,5 +1,3 @@
-# The Stats
-
 ## Data
 
 [YOP: Where did this data come from?]
