@@ -1,6 +1,6 @@
 ## Data
 
-Data was sourced from technical partners at [xx]
+Data was sourced from the National Electricity Commission, and was shared by our partners at Next Tier Advisory.
 
 ### Updating Data
 
