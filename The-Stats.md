@@ -1,6 +1,6 @@
 ## Data
 
-[YOP: Where did this data come from?]
+Data was sourced from technical partners at [xx]
 
 ### Updating Data
 
