@@ -21,7 +21,7 @@ The issue page is a little detailed.
 
 You have the title, which appears as the header of the page as well as in the Issues menu.
 The intro, which is just below the header and give a brief description of the issue.
-"Featured Image` is the image that appears to the right of the title
+`Featured Image` is the image that appears to the right of the title
 Now we have 2 sections:
 
 1. Key Players: This contains a brief description as well as an image, represented by the "Key Players" and "Player Image" sections of the issues edit page.
